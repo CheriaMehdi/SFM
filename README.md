@@ -1,24 +1,13 @@
+# Structure from Motion | Sparse 3D reconstruction
 
-# Structure from Motion Implementation Project
+**Mehdi Cheria · Somaia Elbaradey · Samer Shili**  
+Instructors: Prof. David Fofi, Yohan Fougerolle and Zaar Khizar
 
+Starting with overlapping photographs, we estimate where the cameras were and recover a sparse 3D model of the scene. The Temple and Dino sequences provide calibrated examples. Our own photographs illustrate how calibration and feature coverage affect the result.
 
+[Open the notebook](main.ipynb) · [Run the project](#how-to-run-the-code) · [Results](#results) · [Challenges](#challenges)
 
-- **Authors:**  
-CHERIA Mehdi  
-ELBARADEY Somaia   
-SHILI Samer 
-
-- **Instructors:**  
-Lord Prof. Dr. David Fofi  
-Yohan Fougerolle  
-Zaar Khizar    
-
-## abstract
-
-This project implements a complete Structure from Motion (SfM) pipeline that reconstructs 3D scenes from sequences of 2D images taken from different positions. In this project , pre calibrated 2D images taken from different ponits of view are provided , The implementation builds a sparse 3D point cloud through feature detection, matching, camera pose estimation, triangulation, and bundle adjustment.The problem is solved using classical methods of computer
-vision.
-
-
+![Reconstruction of the Temple sequence](results/result.gif)
 
 ## Objective
 
@@ -420,7 +409,7 @@ Where:
 
 ## **Methodology**
 
-## 1.Extractiong and Matching Features 
+## 1. Extracting and Matching Features 
 
 This section describes the implementation steps of our Structure from Motion pipeline. We focus here on the initial stages: from loading the dataset to building the image-pair connectivity graph.
 
@@ -915,7 +904,7 @@ if rotation_angle > best_rotation_angle and num_points == len(pts_i):
 Install dependencies:
 
 ```bash
-pip install numpy opencv-python scipy open3d matplotlib
+python -m pip install numpy opencv-python scipy open3d matplotlib notebook nbconvert
 ```
 # Structure from Motion Implementation
 
@@ -989,7 +978,7 @@ The code expects images to be in the following location:
 ## Real Results 
 The reconstruction results will be saved in the `results` folder. Here are some sample visualizations:
 
-![Temple Reconstruction](./results/result.gif)
+[View the animated Temple reconstruction](results/result.gif)
 
 ![Result1](images/1.png)
 ![Result1](images/2.png)
